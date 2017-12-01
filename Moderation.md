@@ -2,7 +2,7 @@
 
 * [Adcheck](#adcheck)
 * [Ban](#ban)
-* [kick](#kick)
+* [Kick](#kick)
 * [Mute](#mute)
 * [Purge](#purge)
 * [Reason](#reason)
